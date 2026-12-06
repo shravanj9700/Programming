@@ -1,0 +1,30 @@
+/*
+    Strong Number  -->  Strong Number म्हणजे असा number ज्याच्या प्रत्येक digit च्या 
+                        factorial ची बेरीज त्या original number एवढीच असते. 
+*/
+
+import java.io.*;
+
+class program803
+{
+    public static void main(String A[])throws Exception
+    {
+        int iNo = 0;
+
+        BufferedReader bobj = new BufferedReader(new InputStreamReader(System.in));
+
+        System.out.println("Enter number : ");
+        iNo = Integer.parseInt(bobj.readLine());
+
+        System.out.println("Input value is : "+iNo);
+
+        int iDigit = 0;
+
+        while(iNo != 0)
+        {
+            iDigit = iNo % 10;
+            System.out.println(iDigit);
+            iNo = iNo / 10;
+        }
+    }
+}
